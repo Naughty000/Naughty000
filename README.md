@@ -1,32 +1,38 @@
-<h1 align="center">Arooj Abbas</h1>
-<p align="center">Backend & AI Systems Developer · Final-year CS @ Punjab University, Lahore</p>
+# Arooj Abbas
 
-<p align="center">
-  <a href="https://linkedin.com/in/arooj-abbas80110a3a7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://naughty000.github.io/AROOJ-ABBAS"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-  <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+**Backend & AI systems developer** · Final-year CS at Punjab University, Lahore
 
-## About me
-I build AI agents that do real work. I'm a final-year Computer Science student and the backend developer on ARIA, a multi-agent AI desktop assistant built around a LangGraph tool router.
+> I build AI agents that do real work: reading email, handling messages, summarizing documents, and running browser tasks.
 
-I'm looking for AI/ML or backend internships and entry-level roles (Pakistan or remote), and I take small AI automation projects.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/arooj-abbas80110a3a7)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0F766E?style=flat-square)](https://naughty000.github.io/AROOJ-ABBAS)
 
-## What I'm building
-- **ARIA** (final year project): I own the backend for four agents: Gmail, WhatsApp, document summarizer, and browser automation. LangGraph, Groq, Playwright.
-- **llm-fastapi-starter**: a FastAPI server that connects to an LLM API.
+---
 
-## Tech stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### Right now
+- 🔨 Building **ARIA**, a multi-agent AI desktop assistant (my final year project)
+- 📚 Learning RAG evaluation, agent reliability, and deploying LLM apps
+- 🎯 Looking for AI/ML or backend internships (Pakistan or remote)
 
-LangGraph · Groq API · ChromaDB · Playwright · SQL · REST APIs
+### Projects
+| Project | What it does | Stack |
+|---|---|---|
+| **ARIA** | Multi-agent assistant. I own the Gmail, WhatsApp, document summarizer, and browser automation agents | LangGraph, Groq, Playwright |
+| [**llm-fastapi-starter**](https://github.com/Naughty000/llm-fastapi-starter) | FastAPI server that connects to an LLM API | Python, FastAPI, Groq |
+| **Restaurant Management System** | Platform for restaurant staff and clients, with role-based views | React, Node.js |
 
-## Learning now
-RAG with evaluation, agent reliability, and deploying LLM apps.
+### Toolbox
+| Area | Tools |
+|---|---|
+| AI agents | LangChain, LangGraph, Groq API, ChromaDB |
+| Backend | Python, FastAPI, Flask, REST APIs, SQL, MongoDB |
+| Automation | Playwright, Gmail API |
+| Frontend | React, JavaScript, Tailwind CSS |
+| Workflow | Git, GitHub, Postman |
+
+<details>
+<summary><b>Learning log</b></summary>
+
+I keep daily notes on what I build and the errors I fix, in [llm-fastapi-starter](https://github.com/Naughty000/llm-fastapi-starter/blob/main/learning_notes.md).
+
+</details>
