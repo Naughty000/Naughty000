@@ -5,7 +5,7 @@
 > I build AI agents that do real work: reading email, handling messages, summarizing documents, and running browser tasks.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/arooj-abbas80110a3a7)
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0F766E?style=flat-square)](https://naughty000.github.io/AROOJ-ABBAS)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0F766E?style=flat-square&labelColor=0F766E)](https://naughty000.github.io/AROOJ-ABBAS)
 
 ---
 
