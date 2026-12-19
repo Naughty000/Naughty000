@@ -1,20 +1,21 @@
 # Arooj Abbas
 
-**Backend & AI systems developer** · Final-year CS at Punjab University, Lahore
+Backend and AI systems developer. Final-year CS student at Punjab University, Lahore.
 
-> I build AI agents that do real work: reading email, handling messages, summarizing documents, and running browser tasks.
+I build AI agents that do real work: reading email, handling messages, summarizing documents, and running browser tasks.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/arooj-abbas80110a3a7)
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-0F766E?style=flat-square&logo=linkedin&logoColor=white)](https://naughty000.github.io/AROOJ-ABBAS)
+[LinkedIn](https://linkedin.com/in/arooj-abbas80110a3a7) · [Portfolio](https://naughty000.github.io/AROOJ-ABBAS) · [GitHub](https://github.com/Naughty000)
 
 ---
 
 ### Right now
-- 🔨 Building **ARIA**, a multi-agent AI desktop assistant (my final year project)
-- 📚 Learning RAG evaluation, agent reliability, and deploying LLM apps
-- 🎯 Looking for AI/ML or backend internships (Pakistan or remote)
+
+- Building **ARIA**, a multi-agent AI desktop assistant (my final year project)
+- Learning RAG evaluation, agent reliability, and deploying LLM apps
+- Looking for AI/ML or backend internships (Pakistan or remote)
 
 ### Projects
+
 | Project | What it does | Stack |
 |---|---|---|
 | **ARIA** | Multi-agent assistant. I own the Gmail, WhatsApp, document summarizer, and browser automation agents | LangGraph, Groq, Playwright |
@@ -22,6 +23,7 @@
 | **Restaurant Management System** | Platform for restaurant staff and clients, with role-based views | React, Node.js |
 
 ### Toolbox
+
 | Area | Tools |
 |---|---|
 | AI agents | LangChain, LangGraph, Groq API, ChromaDB |
@@ -29,6 +31,21 @@
 | Automation | Playwright, Gmail API |
 | Frontend | React, JavaScript, Tailwind CSS |
 | Workflow | Git, GitHub, Postman |
+
+### GitHub activity
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Naughty000&hide_border=true&bg_color=00000000&title_color=2DD4BF&text_color=CBD5E1">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Naughty000&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=334155">
+    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Naughty000&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=334155" height="150">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Naughty000&layout=compact&hide_border=true&bg_color=00000000&title_color=2DD4BF&text_color=CBD5E1">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Naughty000&layout=compact&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=334155">
+    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naughty000&layout=compact&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=334155" height="150">
+  </picture>
+</p>
 
 <details>
 <summary><b>Learning log</b></summary>
